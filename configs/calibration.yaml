@@ -1,0 +1,31 @@
+calibration:
+  sphere:
+    diameter_m: 0.078
+  sync:
+    max_time_delta_sec: 0.12
+  detection:
+    blur_kernel: 7
+    adaptive_threshold_block_size: 41
+    adaptive_threshold_c: 7
+    dark_mask_threshold: 85
+    min_radius_px: 10
+    max_radius_px: 250
+    min_circularity: 0.65
+    debug_draw: true
+  sample_filter:
+    min_camera_range_m: 0.4
+    max_camera_range_m: 1.5
+    max_report_vs_peak_delta_m: 0.25
+    require_profile_match: true
+  extrinsic:
+    initial_guess:
+      translation_m: [0.02, 0.0, 0.0]
+      yaw_deg: 0.0
+      pitch_deg: 0.0
+    translation_bounds_m:
+      min: [-0.30, -0.30, -0.30]
+      max: [0.30, 0.30, 0.30]
+    yaw_bounds_deg: [-45.0, 45.0]
+    pitch_bounds_deg: [-45.0, 45.0]
+    beam_penalty_weight: 0.5
+    use_selected_peak_distance: true

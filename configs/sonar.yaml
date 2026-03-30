@@ -1,0 +1,18 @@
+sonar:
+  name: "ping_sonar_r2"
+  device: "/dev/ttyUSB0"
+  baudrate: 115200
+  range_m:
+    min: 0.3
+    max: 2.0
+  confidence_threshold: 60
+  beam:
+    full_angle_deg: 30.0
+  profile:
+    sample_period_sec: 0.000025
+    sound_speed_m_s: 1480.0
+    min_peak_height: 8.0
+    min_peak_prominence: 4.0
+    expected_distance_source: "camera_range"
+    peak_expected_distance_tolerance_m: 0.25
+    max_bottom_ratio: 1.4

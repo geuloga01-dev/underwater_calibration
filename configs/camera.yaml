@@ -1,0 +1,14 @@
+camera:
+  name: "explorehd_3"
+  resolution:
+    width: 1920
+    height: 1080
+  intrinsics:
+    fx: 1180.0
+    fy: 1180.0
+    cx: 960.0
+    cy: 540.0
+  distortion:
+    model: "plumb_bob"
+    coefficients: [0.02, -0.05, 0.0, 0.0, 0.0]
+  image_format: "png"
